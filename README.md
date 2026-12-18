@@ -14,7 +14,7 @@ How I got here: the audience, the research behind the starting-level slider, neu
 ## Roadmap
 
 - [x] Brief, audience and information architecture
-- [x] Wireframes (2 rounds) and research
+- [x] Wireframes and research
 - [x] Visual design system and hi-fi screens
 - [ ] v0.1 reader (in progress)
 - [ ] Usability tests
